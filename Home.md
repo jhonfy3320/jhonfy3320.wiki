@@ -1,6 +1,8 @@
+```html
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Gino%20Viloria&fontSize=70&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Jhon%20Freddy%20Tavera%20Blandón&fontSize=70&animation=fadeIn" />
 </div>
+```
 
 
 <h1 align="center">✨ Jhon Freddy Tavera Blandón ✨</h1>
