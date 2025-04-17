@@ -1,3 +1,8 @@
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Gino%20Viloria&fontSize=70&animation=fadeIn" />
+</div>
+
+
 <h1 align="center">✨ Jhon Freddy Tavera Blandón ✨</h1>
 <p align="center">
   <strong>Ingeniero en Informática | Científico de Datos en formación | Apasionado por el aprendizaje continuo 🚀</strong>
