@@ -1,5 +1,19 @@
 Welcome to the jhonfy3320 wiki!
 
+<p align="center">
+  <img src="https://your-link.com/jhonfreddy-animado.gif" alt="Jhon Freddy Tavera Blandón" />
+</p>
+
+<p align="center">
+  <img src="https://your-link.com/lenguajes.gif" alt="Lenguajes de Programación" />
+</p>
+
+<h1 align="center">✨ Jhon Freddy Tavera Blandón ✨</h1>
+<p align="center">
+  <strong>Ingeniero en Informática | Científico de Datos en formación 🚀</strong>
+</p>
+
+
 <h1 align="center">✨ Jhon Freddy Tavera Blandón ✨</h1>
 <p align="center">
   <strong>Ingeniero en Informática | Científico de Datos | Apasionado por el aprendizaje continuo</strong>
